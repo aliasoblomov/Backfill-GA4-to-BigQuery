@@ -1,0 +1,5 @@
+google-analytics-data>=0.21,<1
+google-cloud-bigquery>=3.30,<4
+google-auth>=2.38,<3
+google-auth-oauthlib>=1.2,<2
+tzdata>=2025.1
