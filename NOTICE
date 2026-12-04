@@ -1,0 +1,6 @@
+The Python ignore rules in .gitignore are derived from GitHub's Python
+.gitignore template, which is dedicated to the public domain under CC0-1.0.
+https://github.com/github/gitignore/blob/main/Python.gitignore
+https://github.com/github/gitignore/blob/main/LICENSE
+
+Google client libraries are installed separately and retain their own licenses.
