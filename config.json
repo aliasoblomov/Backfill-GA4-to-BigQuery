@@ -1,12 +1,15 @@
 {
-"CLIENT_SECRET_FILE": "<Path to your client secret file>",
-"SERVICE_ACCOUNT_FILE": "<Path to your service account JSON file>",
-"SCOPES": ["https://www.googleapis.com/auth/analytics.readonly"],
-"PROPERTY_ID": "<Google Analytics Property ID>",
-"INITIAL_FETCH_FROM_DATE": "2022-01-01",
-"FETCH_TO_DATE": "today",
-"DATASET_ID": "<BigQuery Dataset ID>",
-"TABLE_PREFIX": "_backfill_GA4",
-"PARTITION_BY": "Event_Date",
-"CLUSTER_BY": "Event_Name"
+  "CLIENT_SECRET_FILE": "<Path to your client secret file>",
+  "SERVICE_ACCOUNT_FILE": "<Path to your service account JSON file>",
+  "SCOPES": [
+    "https://www.googleapis.com/auth/analytics.readonly"
+  ],
+  "PROPERTY_ID": "<Google Analytics Property ID>",
+  "INITIAL_FETCH_FROM_DATE": "2022-01-01",
+  "FETCH_TO_DATE": "today",
+  "DATASET_ID": "<BigQuery Dataset ID>",
+  "TABLE_PREFIX": "_backfill_GA4",
+  "PARTITION_BY": "Event_Date",
+  "CLUSTER_BY": "Event_Name",
+  "PROPERTY_TIME_ZONE": ""
 }
